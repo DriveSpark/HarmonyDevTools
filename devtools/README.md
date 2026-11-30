@@ -8,6 +8,16 @@ HarmonyOS 应用内调试工具箱。点悬浮锤子可以查看日志、Crash�
   <img src="https://raw.githubusercontent.com/DriveSpark/HarmonyDevTools/main/docs/images/logs.png" width="222" alt="按关键字筛选当前应用日志">
 </p>
 
+## 从中心仓安装
+
+只打内测包的独立模块可以在模块目录运行以下命令。
+
+```shell
+ohpm install com.ttxz.devtools
+```
+
+如果内测包和生产包共用一个模块，请直接按下节配置 `withToolsTargetDependencies`，将依赖限定在内测目标。
+
 ## 只在内测包接入
 
 1. 在应用工程注册华为多目标构建插件 `@ohos/hvigor-multi-target-package-plugin`，创建内测产品和目标 `withTools`，并将该目标的 `sourceRoots` 指向 `./src/withTools`。启用 `useNormalizedOHMUrl`。[完整可构建示例](https://github.com/DriveSpark/HarmonyDevTools/tree/main/example) · [华为多目标构建指南](https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-customized-multi-targets-and-products-guides/)
