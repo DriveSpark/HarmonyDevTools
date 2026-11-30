@@ -24,3 +24,6 @@ BuildProfile.ets
 .env
 .env.*
 .DS_Store
+
+# The example lockfile is regenerated for each selected HAP target.
+/example/entry/oh-package-lock.json5

@@ -1,0 +1,8 @@
+{
+  "name": "entry",
+  "version": "1.0.0",
+  "dependencies": {},
+  "withToolsTargetDependencies": {
+    "com.ttxz.devtools": "file:../../build/outputs/release/com.ttxz.devtools-0.0.1.har"
+  }
+}

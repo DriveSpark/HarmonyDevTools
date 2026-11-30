@@ -36,7 +36,7 @@ try {
   foreach ($asset in 'devtools_align_ruler.png', 'devtools_launcher_hammer.svg', 'devtools_device_info.svg', 'devtools_screen_info.svg') {
     if (!($members -like "*/media/$asset")) { throw "HAR is missing $asset" }
   }
-  $source = Get-Content -LiteralPath 'devtools/oh-package.json5' -Raw | ConvertFrom-Json
+  $source = Get-Content -LiteralPath 'devtools/oh-package.json5' -Raw -Encoding UTF8 | ConvertFrom-Json
   $manifest = (& tar.exe -xOf $har package/oh-package.json5 | Out-String) | ConvertFrom-Json
   $module = (& tar.exe -xOf $har package/src/main/module.json | Out-String) | ConvertFrom-Json
   if ($manifest.name -ne 'com.ttxz.devtools' -or $manifest.version -ne $source.version -or
